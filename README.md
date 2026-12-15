@@ -1,1 +1,32 @@
-# swiggy-sql-case-study
+# Swiggy SQL Case Study
+
+A SQL case study on a small sample of Swiggy food delivery data (restaurants, ratings and menu items). I answered 16 business questions using MySQL.
+
+## Situation
+A food delivery business has 50,046 rows of menu data across 350 restaurants in Bangalore and Ahmedabad. As one long table, it does not tell the business anything yet.
+
+## Task
+Answer 16 business questions about restaurants, ratings, prices, menus and food types.
+
+## Action
+- Understood the data first: 50,046 rows, 350 restaurants (counted by unique ID), 274 names, 167 cuisine values.
+- Prepared the data: converted text prices to numbers, left out 16 extra cost-for-two rows from price results, averaged per restaurant, and handled ties.
+- Wrote SQL queries: counting and grouping, filtering, averages, ranking inside each city, and matching restaurants across cities.
+
+## Result (highlights)
+- Bangalore has 247 restaurants and Ahmedabad 103, with similar average ratings (4.12 and 4.07).
+- 18 restaurants are rated above 4.5.
+- North Indian,Chinese is the most common cuisine (21 restaurants).
+- 140 restaurants cost more than the average of about ₹356 per person.
+- 118 outlets are fully vegetarian.
+
+## Files
+- `Swiggydata.sql` : [dataset]()
+- `Swiggy_SQL_Case_Study.pdf` : detailed case study with all 16 queries and outputs
+- `Swiggy_SQL_Case_Study_Slides.pdf` : slide summary
+
+## Tool
+MySQL
+
+## Author
+Pratik Karande | [LinkedIn](https://www.linkedin.com/in/pratikkarande7685)

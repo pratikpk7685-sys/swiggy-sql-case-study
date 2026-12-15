@@ -2,6 +2,8 @@
 
 A SQL case study on a small sample of Swiggy food delivery data (restaurants, ratings and menu items). I answered 16 business questions using MySQL.
 
+# Demo video (2 min) : (
+
 ## Situation
 A food delivery business has 50,046 rows of menu data across 350 restaurants in Bangalore and Ahmedabad. As one long table, it does not tell the business anything yet.
 

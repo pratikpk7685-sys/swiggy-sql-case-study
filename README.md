@@ -21,7 +21,7 @@ Answer 16 business questions about restaurants, ratings, prices, menus and food 
 - 118 outlets are fully vegetarian.
 
 ## Files
-- `Swiggydata.sql` : [dataset]()
+- `Swiggydata.sql` : [dataset](https://github.com/pratikpk7685-sys/swiggy-sql-case-study/blob/a802d7e17ae87ae543e232c030004c56bcea4b7f/Swiggydata.sql)
 - `Swiggy_SQL_Case_Study.pdf` : detailed case study with all 16 queries and outputs
 - `Swiggy_SQL_Case_Study_Slides.pdf` : slide summary
 
